@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobigo - Vente de voitures</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+/* POLICES ET TEXTES */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:white;
+    color:#111;
+    line-height:1.6;
+}
+.hero {
+  overflow: hidden;
+}
+.hero-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.navbar {
+    background:black;
+}
+
+.navbar a {
+    color:white ;
+    font-weight:500;
+    letter-spacing:0.5px;
+}
+
+.hero {
+    background:black;
+    color:white;
+    padding:120px 20px;
+    text-align:center;
+    margin-top:70px;
+}
+
+.hero h1 {
+    font-size:3rem;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.hero p {
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.section-title {
+    text-align:center;
+    margin-top:80px;
+    margin-bottom:40px;
+    font-weight:700;
+    font-size:2rem;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:#222;
+}
+
+.section {
+    padding:80px 20px;
+}
+
+.card {
+    border:none;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    padding:20px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    height:200px;
+    object-fit:cover;
+    width:100%;
+    border-radius:5px;
+}
+
+.card h5 {
+    font-weight:700;
+}
+
+.card p {
+    color:#555;
+}
+
+.gray {
+    background:#f5f5f5;
+}
+
+.contact {
+    background:black;
+    color:white;
+    padding:80px 20px;
+}
+
+.contact input,
+.contact textarea {
+    border-radius:0;
+}
+
+.contact button {
+    border-radius:0;
+    font-weight:600;
+}
+
+footer {
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    letter-spacing:1px;
+}
+
+/* LOGOS DES MARQUES */
+.brand-logo {
+    width:40px;
+    height:40px;
+    margin-right:15px;
+}
+
+.brand-item h4 {
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.brand-item p {
+    color:#555;
+    margin-bottom:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU FIXÉ -->
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+<a class="navbar-brand text-white" href="#">Mobigo</a>
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+<li class="nav-item"><a class="nav-link" href="#cars">Voitures</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- TEXTE À GAUCHE -->
+      <div class="col-md-6 text-white">
+        <h1 class="hero-title">
+          Trouvez votre prochaine voiture facilement et rapidement
+        </h1>
+        <p class="hero-text">
+          Location et vente de voitures modernes avec les meilleures offres.
+        </p>
+        <a href="#cars" class="btn btn-danger hero-btn">Découvrir</a>
+      </div>
+
+      <!-- IMAGE À DROITE -->
+      <div class="col-md-6 text-center">
+        <img src="ChatGPT Image 20 mars 2026, 16_00_59.png" alt="Voiture" class="hero-img">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- NOS VOITURES -->
+<section class="container section" id="cars">
+<h2 class="section-title">Nos voitures</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card text-center">
+<h5>BMW Série 3</h5>
+<p class="text-muted">Année : 2019 | Prix : 18 000 €</p>
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="BMW">
+<button class="btn btn-dark mt-3 px-4"><a href="page bmw.html">Voir détails</a></button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center">
+<h5>Mercedes Classe C</h5>
+<p class="text-muted">Année : 2020 | Prix : 22 000 €</p>
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8" alt="Mercedes">
+<button class="btn btn-dark mt-3 px-4"><a href="page mercedes.html">Voir détails</a></button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center">
+<h5>Audi A4</h5>
+<p class="text-muted">Année : 2018 | Prix : 16 500 €</p>
+<img src="https://images.unsplash.com/photo-1606152421802-db97b9c7a11b" alt="Audi">
+<button class="btn btn-dark mt-3 px-4"><a href="page audi.html">Voir détails</a></button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- MARQUES PARTENAIRES AVEC LOGOS À GAUCHE -->
+<section class="section gray">
+<div class="container">
+<h2 class="section-title">Nos marques partenaires</h2>
+<div class="row justify-content-center g-4">
+
+<div class="col-md-3 d-flex align-items-center justify-content-start brand-item">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW" class="brand-logo">
+<div><h4>BMW</h4><p>Performance et sport</p></div>
+</div>
+
+<div class="col-md-3 d-flex align-items-center justify-content-start brand-item">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg" alt="Mercedes" class="brand-logo">
+<div><h4>Mercedes</h4><p>Luxe et confort</p></div>
+</div>
+
+<div class="col-md-3 d-flex align-items-center justify-content-start brand-item">
+<img src="2022-09-28_095438.4924790000.jpg" alt="Audi" class="brand-logo">
+<div><h4>Audi</h4><p>Technologie allemande</p></div>
+</div>
+
+<div class="col-md-3 d-flex align-items-center justify-content-start brand-item">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Tesla_T_symbol.svg" alt="Tesla" class="brand-logo">
+<div><h4>Tesla</h4><p>Voitures électriques</p></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- POURQUOI NOUS -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Pourquoi choisir Mobigo</h2>
+<div class="row text-center g-4">
+<div class="col-md-4"><h5 class="fw-bold">Voitures vérifiées</h5><p>Toutes nos voitures sont contrôlées avant la vente.</p></div>
+<div class="col-md-4"><h5 class="fw-bold">Prix compétitifs</h5><p>Nous proposons les meilleurs prix pour chaque véhicule.</p></div>
+<div class="col-md-4"><h5 class="fw-bold">Service rapide</h5><p>Notre équipe est disponible pour vous accompagner rapidement.</p></div>
+</div>
+</div>
+</section>
+
+<!-- MOBIGO EN CHIFFRES -->
+<section class="section gray">
+<div class="container">
+<h2 class="section-title">Mobigo en chiffres</h2>
+<div class="row text-center g-4">
+
+<div class="col-md-3">
+<h3 class="fw-bold" style="font-size:2rem;color:#111;">500+</h3>
+<p>Voitures vendues</p>
+</div>
+
+<div class="col-md-3">
+<h3 class="fw-bold" style="font-size:2rem;color:#111;">300+</h3>
+<p>Clients satisfaits</p>
+</div>
+
+<div class="col-md-3">
+<h3 class="fw-bold" style="font-size:2rem;color:#111;">10</h3>
+<p>Marques disponibles</p>
+</div>
+
+<div class="col-md-3">
+<h3 class="fw-bold" style="font-size:2rem;color:#111;">5 ans</h3>
+<p>D'expérience</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TEMOIGNAGES -->
+<section class="section gray">
+<div class="container">
+<h2 class="section-title">Avis de nos clients</h2>
+<div class="row text-center g-4">
+<div class="col-md-4"><p>"Très bonne expérience avec Mobigo, voiture parfaite."</p><b>— Karim</b></div>
+<div class="col-md-4"><p>"Service rapide et professionnel."</p><b>— Sarah</b></div>
+<div class="col-md-4"><p>"Je recommande Mobigo pour acheter une voiture."</p><b>— Lucas</b></div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+<h2 class="section-title text-white">Contact</h2>
+<div class="row justify-content-center">
+<div class="col-md-6">
+<form>
+<input class="form-control mb-3" placeholder="Nom">
+<input class="form-control mb-3" placeholder="Email">
+<textarea class="form-control mb-3" placeholder="Message"></textarea>
+<button class="btn btn-light w-100">Envoyer</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Mobigo
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
